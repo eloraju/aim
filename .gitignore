@@ -1,0 +1,7 @@
+.env
+node_modules/
+dist/
+.claude
+.agents
+CLAUDE.md
+skills-lock.json

@@ -1,0 +1,26 @@
+{
+  "name": "jeeves",
+  "module": "src/main.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "bun run src/index.tsx",
+    "dev": "bun src/index.tsx",
+    "typecheck": "bunx tsc --noEmit",
+    "debug": "bun --inspect-wait src/index.tsx"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "latest",
+    "@opentui/core": "^0.2.3",
+    "@opentui/keymap": "^0.2.3",
+    "@opentui/solid": "^0.2.3",
+    "@tanstack/solid-query": "^5.100.9",
+    "solid-js": "^1.9.12"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
